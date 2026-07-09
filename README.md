@@ -1,4 +1,4 @@
-# Q15 App
+# pytest-aws-pipeline
 
 A simple Python application demonstrating a basic addition function with testing via `pytest` and a CI/CD pipeline configuration using AWS CodeBuild.
 
