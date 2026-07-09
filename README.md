@@ -4,7 +4,7 @@ A simple Python application demonstrating a basic addition function with testing
 
 ## Project Structure
 ```text
-q15-app/
+pytest-aws-pipeline/
 ├── app.py              # Main application containing the add function
 ├── test_app.py         # Unit tests using pytest
 ├── requirements.txt    # Project dependencies
